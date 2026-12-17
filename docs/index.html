@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Ochto — all your Claude Code accounts, side by side</title>
-    <meta name="description" content="A Mac app that runs two or three Claude Code accounts at the same time, with live session states and 5-hour and weekly limits per account. 7-day free trial, one-time purchase." />
+    <meta name="description" content="A Mac and Windows app that runs two or three Claude Code accounts at the same time, with live session states and 5-hour and weekly limits per account. 7-day free trial, one-time purchase." />
     <meta property="og:title" content="Ochto — all your Claude Code accounts, side by side" />
     <meta property="og:description" content="Run two or three Claude Code accounts at the same time, in one window." />
     <meta property="og:image" content="assets/social.png" />
@@ -32,10 +32,11 @@
             own account. You see who is waiting for you and how much of each limit is left.
           </p>
           <div class="cta">
-            <a class="button" href="https://github.com/pportella23/ochto-releases/releases/latest/download/Ochto-arm64.dmg">Download free trial</a>
+            <a class="button" href="https://github.com/pportella23/ochto-releases/releases/latest/download/Ochto-arm64.dmg">Download for Mac</a>
+            <a class="button" href="https://github.com/pportella23/ochto-releases/releases/latest/download/Ochto-Setup-x64.exe">Download for Windows</a>
             <a class="button secondary-button" href="#pricing">Buy · <span class="only-usd">US$ 39</span><span class="only-brl">R$ 149</span></a>
           </div>
-          <p class="small">7 days free, no sign-up · Apple silicon · macOS 13+ · requires Claude Code</p>
+          <p class="small">7 days free, no sign-up · macOS 13+ (Apple silicon) or Windows 10/11 (x64) · requires Claude Code</p>
         </div>
         <img class="mascot" src="assets/ochto-wave.svg" alt="" width="260" height="260" />
       </header>
@@ -47,7 +48,7 @@
       <div class="features">
         <div class="feature">
           <h3>Accounts side by side</h3>
-          <p>Personal, work and a side project, each logged in with Claude Code's own <code>/login</code>. Sessions never mix accounts.</p>
+          <p>Personal, work and a side project, each logged in through Claude Code's own login. Sessions never mix accounts.</p>
         </div>
         <div class="feature">
           <h3>Who is waiting for you</h3>
@@ -57,17 +58,29 @@
           <h3>Limits at a glance</h3>
           <p>5-hour and weekly meters for every account, without opening a session. Numbers and reset times on hover.</p>
         </div>
+        <div class="feature">
+          <h3>Chat or terminal</h3>
+          <p>Talk to Claude Code in a clean chat: permissions and questions become buttons, files go in by drag and drop. ⌘E shows the full terminal.</p>
+        </div>
+        <div class="feature">
+          <h3>Find any conversation</h3>
+          <p>⌘K searches what you and Claude wrote, in every account, and picks up an old conversation right where it stopped.</p>
+        </div>
+        <div class="feature">
+          <h3>Mac and Windows</h3>
+          <p>The same app on both, with each system's shortcuts. One license covers two computers, in any mix.</p>
+        </div>
       </div>
 
       <section class="pricing" id="pricing">
         <h2>One price, yours to keep</h2>
         <div class="price-card">
           <div class="price"><span class="only-usd">US$ 39</span><span class="only-brl">R$ 149</span></div>
-          <div class="small">one-time payment · updates included · 2 Macs<span class="only-brl"> · Pix or card</span></div>
+          <div class="small">one-time payment · updates included · 2 computers<span class="only-brl"> · Pix or card</span></div>
           <a class="button only-usd" href="https://checkout.dodopayments.com/buy/pdt_0NrnDw3yxI8hCIOFM1GwO?quantity=1&redirect_url=https%3A%2F%2Fpportella23.github.io%2Fochto-releases%2Fthanks.html">Buy Ochto</a>
           <a class="button only-brl" href="https://checkout.dodopayments.com/buy/pdt_0NrnDw3yxI8hCIOFM1GwO?quantity=1&redirect_url=https%3A%2F%2Fpportella23.github.io%2Fochto-releases%2Fthanks.html&country=BR">Buy Ochto</a>
           <p class="small">
-            Try it free for 7 days first. After paying you get a license key by e-mail; paste it in Ochto › License…
+            Try it free for 7 days first. After paying you get a license key by e-mail; paste it in License… in Ochto
             <span class="only-brl">Payments in reais include the 3.5% IOF tax, added at checkout.</span>
           </p>
         </div>
@@ -89,8 +102,10 @@
         <h2>Questions</h2>
         <h3>What happens after the 7-day trial?</h3>
         <p>Your accounts, projects and history stay. Opening sessions needs a license; sessions already open keep running.</p>
-        <h3>How many Macs can I use?</h3>
-        <p>Two per license. You can free a Mac any time in Ochto › License… › Deactivate on this Mac.</p>
+        <h3>How many computers can I use?</h3>
+        <p>Two per license, Mac or Windows. You can free one any time in License… › Deactivate on this computer (in the Ochto menu on a Mac, in the tray icon's menu on Windows).</p>
+        <h3>Windows says it protected my PC</h3>
+        <p>The Windows installer is not code-signed yet, so SmartScreen may warn about it the first time. Click More info › Run anyway. The installer comes straight from Ochto's GitHub releases.</p>
         <h3>Do I need a Claude subscription?</h3>
         <p>Yes. Ochto runs Claude Code, so each account needs Claude Code access (Pro, Max, Team or Enterprise). Each account's usage is billed by Anthropic as usual.</p>
         <h3>What does Ochto send over the internet?</h3>
